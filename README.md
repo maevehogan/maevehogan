@@ -1,22 +1,22 @@
-# Hi, I'm Maeve
+# Hi, I'm Maeve!
 
-I'm a software engineering student at McGill, currently interning at Pega on the Customer Decision Hub team. Before that I was on the IT & Service Desk team at TraceLink. I'm mostly a backend/full-stack person, but I like picking a direction I don't know much about yet and building my way into it.
+I'm a software engineering student at McGill, currently interning at Pega on the Customer Decision Hub team working on outbound email & SMS runtime. Before that I was on the IT & Service Desk team at TraceLink. I'm mostly a backend/full-stack person, but I like picking a direction I don't know much about yet and building my way into it.
 
 Most of what's here started the same way: I wanted to actually understand something instead of just reading about it, so I built a project around it. Machine learning, mobile dev, RAG pipelines: I'd rather learn by getting something over-my-head working and figuring out the rest as I go.
 
-Based in Montreal. Open to opportunities, and feel free to reach out if you want to connect, compare notes on a project, or just tell me what to build next.
+I'm open to opportunities, and feel free to reach out if you want to connect, compare notes on a project, or just inspire me what to build next!
 
 ## Skills & tools
 
-**Languages:** Swift, Python, JavaScript
+**Languages:** Jave, Python, Swift, JavaScript, OCaml, C
 
-**Backend:** Vapor (Fluent ORM), PostgreSQL, JWT auth, REST APIs
+**Backend:** Node.js, Vapor (Fluent ORM), PostgreSQL, JWT auth, REST APIs
 
 **Frontend / Mobile:** SwiftUI, React, Tailwind CSS
 
-**ML / Data:** NumPy, scikit-learn, Hugging Face Transformers, Jupyter, TF-IDF & classic NLP
+**ML / Data:** NumPy, scikit-learn, numpy, Hugging Face Transformers, Jupyter, TF-IDF & classic NLP
 
-**Other:** Supabase, Plaid API, OpenAI API, Git/GitHub
+**Other:** Supabase, Plaid API, OpenAI API, Git/GitHub, low-code development
 
 ## Projects
 
